@@ -79,7 +79,7 @@ const aryan_das = {
 <td width="25%" align="left" valign="middle"><strong>Haze Unlock</strong></td>
 <td width="25%" align="left" valign="middle"><sub>Face unlock for Windows sign-in on any webcam, with local liveness checks</sub></td>
 <td width="25%" align="left" valign="middle"><img height="32" src="https://skillicons.dev/icons?i=python,opencv,windows&theme=dark" alt="Haze Unlock"/></td>
-<td width="25%" align="left" valign="middle"><a href="https://github.com/aryandas079/Haze_Unlock"><img src="https://img.shields.io/badge/Repo-21262D?style=for-the-badge&logo=github&logoColor=white" alt="Repo" height="24"/></a></td>
+<td width="25%" align="left" valign="middle"><a href="https://github.com/aryandas079/Haze_Unlock"><img src="https://img.shields.io/badge/Repo-21262D?style=for-the-badge&logo=github&logoColor=white" alt="Repo" height="24"/></a><a href="https://github.com/aryandas079/Haze_Unlock/releases/latest"><img src="https://img.shields.io/badge/Download-F85D7F?style=for-the-badge" alt="Download" height="24"/></a></td>
 </tr>
 <tr>
 <td width="25%" align="left" valign="middle"><strong>CrispHaze</strong></td>
@@ -155,14 +155,6 @@ const aryan_das = {
 <strong>Instagram</strong>
 <br/><br/>
 <a href="https://www.instagram.com/iam_aryandas/"><img height="48" src="https://skillicons.dev/icons?i=instagram&theme=dark" alt="Instagram"/></a>
-<br/>
-<sub>@iam_aryandas</sub>
-<br/><br/>
-</td>
-<td width="20%" align="center">
-<strong>X</strong>
-<br/><br/>
-<a href="https://x.com/iam_aryandas"><img height="48" src="https://skillicons.dev/icons?i=twitter&theme=dark" alt="X"/></a>
 <br/>
 <sub>@iam_aryandas</sub>
 <br/><br/>
